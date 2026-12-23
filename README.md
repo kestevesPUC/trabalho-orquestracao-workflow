@@ -3,7 +3,7 @@
 Pipeline orquestrado com **Apache Airflow** que coleta candles de 1 hora da API pública da Binance,
 organiza os dados em camadas (Bronze → Silver → Gold), calcula indicadores técnicos e registra alertas.
 
-> **Vídeo do pitch:** _adicionar o link aqui_ (YouTube não listado ou Google Drive com acesso por link).
+> **Vídeo do pitch:** https://youtu.be/-GtLybNIBko
 
 ## O problema
 
